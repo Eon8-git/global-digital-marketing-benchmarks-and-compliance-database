@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "title": "Global Digital Marketing Benchmarks & Industry Ad Compliance Database",
+    "upload_type": "dataset",
+    "publication_date": "2026-11-25",
+    "version": "1.0",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "creators": [{"name": "EON8 Research Team", "affiliation": "Research and Development, EON8"}],
+    "description": "<p>A two-table open meta-database (44 records / 552 data points, CC BY 4.0) pairing 20 cited published marketing benchmarks (<code>benchmarks.csv</code>) across CRO, Paid Search, SEO/AI Search, Social Media, Influencer Marketing, Email, Healthcare, Real Estate, and SaaS with 24 official regulated-industry digital advertising rules (<code>industry_ad_rules.csv</code>).</p><p>Maintained by EON8 Research Team (Research and Development, EON8): <a href=\"https://www.eon8.com/digital-marketing-benchmarks-compliance-database/\">https://www.eon8.com/digital-marketing-benchmarks-compliance-database/</a>.</p>",
+    "keywords": ["marketing benchmarks", "conversion rate optimization", "healthcare advertising", "fair housing advertising", "influencer disclosure", "open dataset"],
+    "related_identifiers": [
+      {"identifier": "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/", "relation": "isDocumentedBy", "resource_type": "publication", "scheme": "url"},
+      {"identifier": "https://github.com/eon8-data/digital-marketing-benchmarks-compliance-database", "relation": "isSupplementedBy", "resource_type": "dataset", "scheme": "url"}
+    ]
+  }
+}

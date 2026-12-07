@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Marketing Benchmarks &amp; Ad Compliance Database — Lookup | EON8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero"><div class="wrap">
+    <div class="eyebrow">Open Dataset v1.0 (2026-Q4) · CC BY 4.0 · EON8 Research Team (Research &amp; Development)</div>
+    <h1>Global Digital Marketing Benchmarks &amp; Industry Ad Compliance Database</h1>
+    <p>Search 20 cited empirical CRO, PPC, SEO, Social &amp; Influencer benchmarks paired with 24 official Healthcare, Real Estate/Housing, Influencer, and Privacy ad rules.</p>
+  </div></header>
+  <main class="wrap">
+    <div class="tabs">
+      <button class="tab active" data-view="benchmarks">Empirical Benchmarks (20)</button>
+      <button class="tab" data-view="rules">Regulated-Industry Ad Rules (24)</button>
+    </div>
+    <section id="panel-benchmarks" class="panel">
+      <div class="controls"><input id="b-q" type="search" placeholder="Search metric, publisher (Baymard, Unbounce, WordStream, Pew)..."><select id="b-sec"><option value="">All disciplines / industries</option></select><button id="b-export" class="btn-export" type="button">Export CSV</button></div>
+      <div id="b-count" class="count">Loading...</div>
+      <div class="table-wrap"><table><thead><tr><th>Discipline / Industry</th><th>Metric &amp; Summary</th><th>Benchmark</th><th>Publisher &amp; Year</th><th>Check</th></tr></thead><tbody id="b-rows"></tbody></table></div>
+    </section>
+    <section id="panel-rules" class="panel hidden">
+      <div class="controls"><input id="r-q" type="search" placeholder="Search Healthcare, Housing, HIPAA, FDA, FTC, Meta, Google, GDPR..."><select id="r-sec"><option value="">All 4 sectors</option></select><button id="r-export" class="btn-export" type="button">Export CSV</button></div>
+      <div id="r-count" class="count">Loading...</div>
+      <div class="table-wrap"><table><thead><tr><th>Sector &amp; Jurisdiction</th><th>Rule &amp; Summary</th><th>Regulator / Platform</th><th>Cert / Approval</th><th>Check</th></tr></thead><tbody id="r-rows"></tbody></table></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner">
+    <div>DOI: <a href="https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI">10.5281/zenodo.PENDING_CONCEPT_DOI</a></div>
+    <div>Maintained by <a href="https://www.eon8.com/" target="_blank" rel="noopener">EON8 Research Team (Research &amp; Development, EON8)</a></div>
+  </div></footer>
+  <script src="app.js"></script>
+</body>
+</html>

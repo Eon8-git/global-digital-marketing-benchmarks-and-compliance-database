@@ -1,0 +1,11 @@
+{
+  "title": "Global Digital Marketing Benchmarks & Industry Ad Compliance Database",
+  "id": "eon8data/digital-marketing-benchmarks-compliance-database",
+  "subtitle": "Published CRO, PPC, SEO & Social benchmarks paired with Healthcare, Housing & Influencer ad laws",
+  "description": "**Version 1.0 (2026-Q4) · License: CC BY 4.0 · DOI: [10.5281/zenodo.PENDING_CONCEPT_DOI](https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI)**\n\nTwo primary-sourced CSV tables (**44 records / 552 data points**): 20 published empirical marketing benchmarks (`benchmarks.csv`) from Baymard, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, and First Page Sage, paired with 24 regulated-industry digital advertising & compliance rules (`industry_ad_rules.csv`) covering Healthcare, Real Estate/Housing, Influencer Disclosures, and SaaS/Email Privacy.\n\nMaintained by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)).",
+  "isPrivate": false,
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["marketing", "business", "law", "healthcare", "real estate"],
+  "collaborators": [],
+  "data": []
+}

@@ -1,0 +1,26 @@
+file,column,type,allowed_values,description
+benchmarks.csv,benchmark_id,string,BM-001 .. BM-NNN,Unique benchmark record ID
+benchmarks.csv,discipline_or_industry,string,free text,Marketing channel or industry vertical
+benchmarks.csv,channel_or_focus,string,free text,Specific channel or funnel stage measured
+benchmarks.csv,metric_name,string,free text,KPI or benchmark metric
+benchmarks.csv,reported_benchmark,string,published figure or hub note,Published empirical value (never fabricated)
+benchmarks.csv,summary,string,max 300 characters,Context and caveats from the published study
+benchmarks.csv,publisher,string,free text,Research organization or platform that published the benchmark
+benchmarks.csv,publication_year,string,YYYY,Year published
+benchmarks.csv,source_url,string (URL),https URL,Direct link to the published benchmark study or hub
+benchmarks.csv,verification_status,string,verified | unverified,verified = exact figure verified in primary/current summary; unverified = hub linked pending PDF extraction
+benchmarks.csv,notes,string,free text,Methodology or scope notes
+benchmarks.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date verified
+industry_ad_rules.csv,rule_id,string,Prefix + 3-digit number,Unique industry compliance rule ID
+industry_ad_rules.csv,industry_sector,string,"Healthcare | Real Estate & Housing | Influencer & Social | SaaS, Email & Privacy",Regulated sector
+industry_ad_rules.csv,jurisdiction,string,free text,"Country, region, or platform scope"
+industry_ad_rules.csv,iso_code,string,ISO2 | EU | GLOBAL,Jurisdiction code
+industry_ad_rules.csv,regulator_or_platform,string,free text,Issuing regulator or ad platform
+industry_ad_rules.csv,rule_name,string,free text,"Official law, regulation, guidance, or platform policy name"
+industry_ad_rules.csv,instrument_type,string,law | regulation | guidance | platform_policy,Type of rule
+industry_ad_rules.csv,summary,string,max 300 characters,Plain-language compliance summary
+industry_ad_rules.csv,preapproval_or_certification_required,string,Y | N,"Whether platform certification, registration, or special category declaration is required"
+industry_ad_rules.csv,source_url,string (URL),https URL,Official regulator or platform URL
+industry_ad_rules.csv,verification_status,string,verified | unverified,Verification status
+industry_ad_rules.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date verified
+industry_ad_rules.csv,notes,string,free text,Caveats or verification notes

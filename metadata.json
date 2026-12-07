@@ -1,0 +1,22 @@
+{
+  "titles": [
+    {"title": "Global Digital Marketing Benchmarks & Industry Ad Compliance Database"},
+    {"title": "Published Empirical CRO, Paid Ads, SEO & Social Benchmarks Paired with Healthcare, Real Estate, Influencer & Privacy Ad Rules", "titleType": "Subtitle"}
+  ],
+  "creators": [{"name": "EON8 Research Team", "nameType": "Organizational", "affiliation": [{"name": "Research and Development, EON8"}]}],
+  "publisher": "EON8",
+  "publicationYear": "2026",
+  "version": "1.0",
+  "dates": [{"date": "2026-11-25", "dateType": "Issued"}, {"date": "2026-11-25", "dateType": "Updated"}],
+  "types": {"resourceTypeGeneral": "Dataset", "resourceType": "Marketing benchmark and compliance meta-dataset"},
+  "language": "en",
+  "formats": ["text/csv"],
+  "rightsList": [{"rights": "Creative Commons Attribution 4.0 International", "rightsIdentifier": "CC-BY-4.0", "rightsUri": "https://creativecommons.org/licenses/by/4.0/"}],
+  "subjects": [{"subject": "conversion rate optimization"}, {"subject": "healthcare advertising"}, {"subject": "fair housing advertising"}, {"subject": "influencer marketing"}, {"subject": "digital marketing benchmarks"}],
+  "descriptions": [{"descriptionType": "Abstract", "description": "A two-table open meta-database (44 records / 552 data points) combining 20 published empirical marketing benchmarks with 24 official regulated-industry digital advertising rules across Healthcare, Real Estate/Housing, Influencer Marketing, and SaaS/Email Privacy. Maintained by EON8 Research Team under CC BY 4.0."}],
+  "relatedIdentifiers": [
+    {"relatedIdentifier": "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/", "relatedIdentifierType": "URL", "relationType": "IsDocumentedBy"},
+    {"relatedIdentifier": "https://github.com/eon8-data/digital-marketing-benchmarks-compliance-database", "relatedIdentifierType": "URL", "relationType": "IsSupplementedBy"}
+  ],
+  "identifiers": [{"identifier": "10.5281/zenodo.PENDING_CONCEPT_DOI", "identifierType": "DOI"}]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/#article",
+    "headline": "Global Digital Marketing Benchmarks & Industry Ad Compliance Database (2026 Dataset)",
+    "description": "Free open meta-database pairing 20 published CRO, PPC, SEO, Social & Influencer benchmarks with 24 official Healthcare, Real Estate, Influencer & Privacy ad rules.",
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-11-25",
+    "author": {"@type": "Organization", "name": "EON8 Research Team", "description": "Research and Development team at EON8", "url": "https://www.eon8.com/"},
+    "publisher": {"@type": "Organization", "name": "EON8", "url": "https://www.eon8.com/", "logo": {"@type": "ImageObject", "url": "https://www.eon8.com/wp-content/uploads/2021/03/eon_logo-1.png"}}
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "@id": "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/#dataset",
+    "name": "Global Digital Marketing Benchmarks & Industry Ad Compliance Database",
+    "description": "Open meta-database of 20 published empirical marketing benchmarks and 24 official Healthcare, Real Estate, Influencer, and SaaS/Privacy digital advertising rules (44 records / 552 data points) under CC BY 4.0.",
+    "url": "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/",
+    "identifier": "https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI",
+    "version": "1.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "creator": {"@type": "Organization", "name": "EON8 Research Team", "description": "Research and Development team at EON8", "url": "https://www.eon8.com/"},
+    "publisher": {"@type": "Organization", "name": "EON8", "url": "https://www.eon8.com/"},
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-11-25",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI",
+      "https://github.com/eon8-data/digital-marketing-benchmarks-compliance-database",
+      "https://huggingface.co/datasets/EON8-Data/digital-marketing-benchmarks-compliance-database",
+      "https://www.kaggle.com/datasets/eon8data/digital-marketing-benchmarks-compliance-database",
+      "https://huggingface.co/spaces/EON8-Data/marketing-benchmarks-compliance-lookup"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "What are the baseline e-commerce cart abandonment and landing page conversion rates?", "acceptedAnswer": {"@type": "Answer", "text": "Baymard Institute's aggregate e-commerce benchmark sits around 70.19%-70.22% cart abandonment, while Unbounce's cross-industry median landing page conversion rate is 6.6%."}},
+      {"@type": "Question", "name": "What special restrictions govern healthcare and real estate digital ads?", "acceptedAnswer": {"@type": "Answer", "text": "Healthcare ads face FDA/FTC/HIPAA, EU GDPR Article 9, UK MHRA/ASA, Google Healthcare certification, and OpenAI's US-only healthcare restriction. Real estate/housing ads must follow the US Fair Housing Act, Meta Special Ad Category targeting limits, Google Housing personalized-ad bans, and OpenAI's ban on individual housing listings."}}
+    ]
+  }
+]

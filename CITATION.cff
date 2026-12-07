@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Global Digital Marketing Benchmarks & Industry Ad Compliance Database"
+abstract: "A primary-sourced meta-database combining 20 published empirical marketing benchmarks (CRO, Paid Search, SEO/AI Search, Social, Influencer, Email, Healthcare, Real Estate, SaaS) with 24 official regulated-industry digital advertising rules."
+authors:
+  - name: "EON8 Research Team"
+    affiliation: "Research and Development, EON8"
+version: "1.0"
+date-released: "2026-11-25"
+license: CC-BY-4.0
+publisher:
+  name: "EON8"
+url: "https://www.eon8.com/digital-marketing-benchmarks-compliance-database/"
+doi: "10.5281/zenodo.PENDING_CONCEPT_DOI"
+repository-code: "https://github.com/eon8-data/digital-marketing-benchmarks-compliance-database"
+keywords:
+  - conversion rate benchmarks
+  - healthcare advertising rules
+  - real estate advertising compliance
+  - influencer marketing disclosure
+  - saas marketing benchmarks
+  - open dataset
