@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Builds benchmarks.csv (26 cited empirical marketing benchmark findings across CRO,
+Builds benchmarks.csv (21 cited empirical marketing benchmark findings across CRO,
 Paid Ads, SEO, Social, Influencer, Email, Healthcare, Real Estate & SaaS),
 industry_ad_rules.csv (24 official Healthcare, Housing/Real Estate, Influencer &
 Privacy/Email advertising rules), and codebook.csv for EON8 Research Team (v1.0).
@@ -40,6 +40,7 @@ def build_benchmarks():
         ("BM-018", "Real Estate Marketing", "Property Paid Search & Lead Gen", "Real estate lead-gen & special-ad-category constraints", "Restricted audience targeting", "Real estate advertisers face strict non-discrimination targeting restrictions on Meta (Special Ad Category) and Google (Housing Personalized Ads) alongside OpenAI's ban on individual housing listings.", "HUD, Meta & Google Policy Hubs", "2026", "https://www.hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview", "verified", "Shifts competitive advantage toward local SEO, portal syndication, broad-targeting creative, and CRM follow-up speed."),
         ("BM-019", "SaaS & B2B Tech", "B2B SaaS Funnel & Conversion", "B2B SaaS landing page & SEO lead conversion dynamics", "Longer funnel, higher ACV", "Unbounce and First Page Sage benchmarks show B2B SaaS demo/trial pages convert at lower raw percentages than consumer lead-gen but yield higher deal values and benefit strongly from AI search pre-qualification.", "Unbounce & First Page Sage", "2025", "https://firstpagesage.com/resources/conversion-rate-benchmarks/", "unverified", "Cross-reference with Semrush 4.4x AI search conversion study (BM-009)."),
         ("BM-020", "SaaS & B2B Tech", "PLG, Content & AI Search Citations", "Top third-party citation sources for B2B software discovery", "G2, Reddit, LinkedIn, Docs", "Multi-engine AI citation analyses show B2B SaaS buyers increasingly discover software via Reddit, G2, LinkedIn, YouTube, and structured official documentation.", "Search Engine Land / Peec AI Syntheses", "2026", "https://searchengineland.com/", "unverified", "Connects directly to EON8's AI Search Visibility & Brand Citation Database."),
+        ("BM-021", "B2B Marketing", "Newsletter sponsorships", "Median asking price per newsletter placement", "$999", "Across 53 published B2B newsletter price lists, the middle half of offers ranged from $400 to $1,750 per placement. Each offer counted once.", "B2B Influencers", "2026", "https://b2binfluencer.marketing/research/sponsorship-prices/", "verified", "December 1, 2026 snapshot. Package prices are divided by the stated placement count. Advertised prices may differ from amounts paid.", "2026-12-21"),
     ]
     cols = [
         "benchmark_id", "discipline_or_industry", "channel_or_focus", "metric_name",
@@ -49,7 +50,7 @@ def build_benchmarks():
     out = []
     for r in rows:
         d = dict(zip(cols, r))
-        d["last_checked"] = LAST_CHECKED
+        d["last_checked"] = r[len(cols)] if len(r) > len(cols) else LAST_CHECKED
         out.append(d)
     return out
 

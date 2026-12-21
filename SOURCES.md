@@ -1,11 +1,11 @@
 # Official & Empirical Sources Directory (Version 1.0)
 
-Compiled by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)). Checked on **2026-11-25**.
+Compiled by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)). See each row for its verification date.
 
 ## Verification Standard
 
-- `verified` (`29/44` records: `10/20` benchmarks + `19/24` industry ad rules): Confirmed directly from the original published research page or official statutory/platform policy URL.
-- `unverified` (`15/44` records: `10/20` benchmarks + `5/24` rules): Retained with official publisher or regulator portal links while direct annual-edition study permalinks or local-language decrees are scheduled for v1.1 (2027-Q1).
+- `verified` (`30/45` records: `11/21` benchmarks + `19/24` industry ad rules): Confirmed directly from the original published research page or official statutory/platform policy URL.
+- `unverified` (`15/45` records: `10/21` benchmarks + `5/24` rules): Retained with official publisher or regulator portal links while direct annual-edition study permalinks or local-language decrees are scheduled for v1.1 (2027-Q1).
 
 ## 1. Empirical Marketing Benchmark Sources (`benchmarks.csv`)
 
@@ -24,6 +24,7 @@ Compiled by **EON8 Research Team** (Research and Development, [EON8](https://www
 | **HubSpot** | State of Marketing Report | https://www.hubspot.com/state-of-marketing |
 | **Litmus** | State of Email Reports | https://www.litmus.com/resources/state-of-email-reports |
 | **Search Engine Land** | AI Search Citation Analyses | https://searchengineland.com/ |
+| **B2B Influencers** | Newsletter sponsorship asking prices | https://b2binfluencer.marketing/research/sponsorship-prices/ |
 
 ## 2. Official Regulatory & Ad Platform Policy Sources (`industry_ad_rules.csv`)
 

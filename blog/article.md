@@ -1,6 +1,6 @@
 # Global Digital Marketing Benchmarks & Industry Ad Compliance Database (2026 Dataset)
 
-A primary-sourced CC BY 4.0 meta-database combining **20 published empirical marketing benchmarks** and **24 regulated-industry digital advertising rules** (44 total records, 29/44 primary-verified, checked `2026-11-25`), maintained by **EON8 Research Team** (*Research and Development, [EON8](https://www.eon8.com/)*).
+A primary-sourced CC BY 4.0 meta-database combining **21 published empirical marketing benchmarks** and **24 regulated-industry digital advertising rules** (45 total records, 30/45 primary-verified, see CSVs for check dates), maintained by **EON8 Research Team** (*Research and Development, [EON8](https://www.eon8.com/)*).
 
 > **Zero fabricated averages and not legal advice.** Every benchmark cites its original published research study (Baymard, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage), and every rule links directly to official statutory or platform documentation.
 
@@ -18,7 +18,7 @@ A primary-sourced CC BY 4.0 meta-database combining **20 published empirical mar
 - **Kaggle Dataset:** https://www.kaggle.com/datasets/eon8data/digital-marketing-benchmarks-compliance-database
 - **Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI
 
-## 1. Published Empirical Marketing Benchmarks (20 Findings)
+## 1. Published Empirical Marketing Benchmarks (21 Findings)
 
 | ID | Sector / Discipline | Metric | Reported Benchmark | Publisher | Year | Check |
 |---|---|---|---|---|---:|---|
@@ -42,6 +42,7 @@ A primary-sourced CC BY 4.0 meta-database combining **20 published empirical mar
 | BM-018 | Real Estate Marketing | Real estate lead-gen & special-ad-category constraints | **Restricted audience targeting** | [HUD, Meta & Google Policy Hubs](https://www.hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview) | 2026 | verified |
 | BM-019 | SaaS & B2B Tech | B2B SaaS landing page & SEO lead conversion dynamics | **Longer funnel, higher ACV** | [Unbounce & First Page Sage](https://firstpagesage.com/resources/conversion-rate-benchmarks/) | 2025 | unverified |
 | BM-020 | SaaS & B2B Tech | Top third-party citation sources for B2B software discovery | **G2, Reddit, LinkedIn, Docs** | [Search Engine Land / Peec AI Syntheses](https://searchengineland.com/) | 2026 | unverified |
+| BM-021 | B2B Marketing | Median asking price per newsletter placement | **$999** | [B2B Influencers](https://b2binfluencer.marketing/research/sponsorship-prices/) | 2026 | verified |
 
 ## 2. Regulated-Industry Digital Advertising & Compliance Rules (24 Rules)
 

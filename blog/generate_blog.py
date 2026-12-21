@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates blog/article.md and blog/article.html with 100% parity across all 44 records."""
+"""Generates blog/article.md and blog/article.html with 100% parity across all records."""
 import csv, html, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -15,7 +15,7 @@ def main():
 
     md = [
         "# Global Digital Marketing Benchmarks & Industry Ad Compliance Database (2026 Dataset)\n",
-        f"A primary-sourced CC BY 4.0 meta-database combining **{len(bms)} published empirical marketing benchmarks** and **{len(rules)} regulated-industry digital advertising rules** ({tot} total records, {ver}/{tot} primary-verified, checked `2026-11-25`), maintained by **EON8 Research Team** (*Research and Development, [EON8](https://www.eon8.com/)*).\n",
+        f"A primary-sourced CC BY 4.0 meta-database combining **{len(bms)} published empirical marketing benchmarks** and **{len(rules)} regulated-industry digital advertising rules** ({tot} total records, {ver}/{tot} primary-verified, see CSVs for check dates), maintained by **EON8 Research Team** (*Research and Development, [EON8](https://www.eon8.com/)*).\n",
         "> **Zero fabricated averages and not legal advice.** Every benchmark cites its original published research study (Baymard, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage), and every rule links directly to official statutory or platform documentation.\n",
         "## The Short Answer\n",
         "- **AI summaries shift traffic from volume to intent:** Pew Research (July 2025) measured link clicks dropping from 15% to 8% when Google AI Summaries appear, while Semrush reported AI-referred visitors converting 4.4x higher than standard organic traffic.",
@@ -27,7 +27,7 @@ def main():
         "- **Interactive Lookup App (HF Space):** https://huggingface.co/spaces/EON8-Data/marketing-benchmarks-compliance-lookup",
         "- **Kaggle Dataset:** https://www.kaggle.com/datasets/eon8data/digital-marketing-benchmarks-compliance-database",
         "- **Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI\n",
-        "## 1. Published Empirical Marketing Benchmarks (20 Findings)\n",
+        f"## 1. Published Empirical Marketing Benchmarks ({len(bms)} Findings)\n",
         "| ID | Sector / Discipline | Metric | Reported Benchmark | Publisher | Year | Check |",
         "|---|---|---|---|---|---:|---|",
     ]
