@@ -40,9 +40,9 @@ configs:
 
 ## Dataset Summary
 
-Two linked CSV tables (**44 records**, **552 structured cells**, **29/44 primary-verified**, checked `2026-11-25`) pairing empirical channel performance benchmarks with regulated-industry ad compliance obligations:
+Two linked CSV tables (**45 records**, **564 structured cells**, **30/45 primary-verified**, per-row check dates) pairing empirical channel performance benchmarks with regulated-industry ad compliance obligations:
 
-- **`benchmarks` (`benchmarks.csv`, 20 rows, 12 columns):** Published conversion, CTR, engagement, cart abandonment, and AI search click benchmarks across CRO, Paid Search, SEO/AI Search, Social Media, Influencer Marketing, Email, Healthcare, Real Estate, and SaaS (Baymard, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage).
+- **`benchmarks` (`benchmarks.csv`, 21 rows, 12 columns):** Published conversion, CTR, engagement, cart abandonment, and AI search click benchmarks across CRO, Paid Search, SEO/AI Search, Social Media, Influencer Marketing, Email, Healthcare, Real Estate, and SaaS (Baymard, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage).
 - **`industry_ad_rules` (`industry_ad_rules.csv`, 24 rows, 13 columns):** Statutory and platform compliance rules governing Healthcare (FDA OPDP, HIPAA tracking limits, Google Pharma/LegitScript), Real Estate (Fair Housing Act, Meta Special Ad Categories), Influencer Disclosures (FTC 16 CFR Part 255, UK ASA/CAP, France Loi 2023-451, India ASCI, Japan stealth-marketing ban), and SaaS/Email Privacy Consent (GDPR, CCPA/CPRA, DPDP, ePrivacy).
 
 ## Quickstart
@@ -70,16 +70,16 @@ print(verified[["rule_id", "industry_sector", "jurisdiction", "regulator_or_plat
 
 | Config | File | Rows | Columns | Cells | Primary-Verified |
 |---|---|---:|---:|---:|---:|
-| `benchmarks` (default) | `benchmarks.csv` | 20 | 12 | 240 | 10 / 20 (50%) |
+| `benchmarks` (default) | `benchmarks.csv` | 21 | 12 | 252 | 11 / 21 (52.4%) |
 | `industry_ad_rules` | `industry_ad_rules.csv` | 24 | 13 | 312 | 19 / 24 (79%) |
-| **Total** | **2 CSV tables** | **44** | **25 fields** | **552** | **29 / 44 (65.9%)** |
+| **Total** | **2 CSV tables** | **45** | **25 fields** | **564** | **30 / 45 (66.7%)** |
 
 Schema definitions live in `codebook.csv`, and all study and regulator URLs are indexed in `SOURCES.md`.
 
 ## Verification & Epistemic Policy
 
-- `verified` (`29/44` rows): Checked directly against the original published benchmark page or official statutory/platform policy URL on `2026-11-25`.
-- `unverified` (`15/44` rows): Retained with official publisher or regulator portal URLs while direct annual-edition study permalinks and local-language decrees await v1.1 primary audit.
+- `verified` (`30/45` rows): Checked directly against the original published benchmark page or official statutory/platform policy URL on each row’s check date.
+- `unverified` (`15/45` rows): Retained with official publisher or regulator portal URLs while direct annual-edition study permalinks and local-language decrees await v1.1 primary audit.
 
 ## Cross-Platform Access
 

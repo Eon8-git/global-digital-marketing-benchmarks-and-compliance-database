@@ -16,7 +16,7 @@
   <h3 align="center">Global Digital Marketing Benchmarks &amp; Industry Ad Compliance Database</h3>
 
   <p align="center">
-    Primary-sourced meta-database pairing 20 published empirical marketing benchmarks with 24 official regulated-industry digital ad rules across Healthcare, Real Estate, Influencer Marketing, and Privacy Consent.
+    Primary-sourced meta-database pairing 21 published empirical marketing benchmarks with 24 official regulated-industry digital ad rules across Healthcare, Real Estate, Influencer Marketing, and Privacy Consent.
     <br />
     <a href="./SOURCES.md"><strong>Explore the official benchmark &amp; legal sources »</strong></a>
     <br />
@@ -61,18 +61,18 @@
 
 > **Zero fabricated averages and not legal advice.** Maintained by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)). Every benchmark cites its original published research study, and every compliance rule links to official regulatory or platform documentation.
 
-Performance benchmarks without compliance context mislead agencies working in regulated verticals. This repository connects **two structured CSV tables** (**44 total records**, **552 structured cells**, **29/44 primary-verified** as of `2026-11-25`):
+Performance benchmarks without compliance context mislead agencies working in regulated verticals. This repository connects **two structured CSV tables** (**45 total records**, **564 structured cells**, **30/45 primary-verified** with per-record check dates):
 
-1. **`benchmarks.csv` (20 cited empirical findings, 12 columns):** Published conversion, CTR, engagement, cart abandonment, and AI search click benchmarks across CRO, Paid Search, SEO/AI Search, Social Media, Influencer Marketing, Email, Healthcare, Real Estate, and SaaS (Baymard Institute, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage).
+1. **`benchmarks.csv` (21 cited empirical findings, 12 columns):** Published conversion, CTR, engagement, cart abandonment, newsletter sponsorship pricing, and AI search click benchmarks across CRO, Paid Search, SEO/AI Search, Social Media, Influencer Marketing, Email, Healthcare, Real Estate, and SaaS (Baymard Institute, Unbounce, WordStream, Pew Research, Ahrefs, Semrush, BrightEdge, Rival IQ, Influencer Marketing Hub, HubSpot, Litmus, First Page Sage).
 2. **`industry_ad_rules.csv` (24 regulated-industry ad rules, 13 columns):** Statutory and platform compliance rules governing Healthcare (HIPAA tracking limits, LegitScript/Google Pharma, FDA, UK MHRA), Real Estate (US Fair Housing Act, Meta Special Ad Categories), Influencer Disclosures (FTC 16 CFR Part 255, UK ASA/CAP, France Loi 2023-451, India ASCI, Japan stealth-marketing ban), and SaaS/Email Privacy Consent (CAN-SPAM, GDPR/ePrivacy, CASL, PECR).
 
 ### Coverage and Verification
 
 | Table | Records | Columns | Data Points (Cells) | Primary-Verified |
 |---|---:|---:|---:|---:|
-| `benchmarks.csv` | 20 | 12 | 240 | 10 / 20 (50%) |
+| `benchmarks.csv` | 21 | 12 | 252 | 11 / 21 (52.4%) |
 | `industry_ad_rules.csv` | 24 | 13 | 312 | 19 / 24 (79%) |
-| **Total** | **44** | **25 schema fields** | **552** | **29 / 44 (65.9%)** |
+| **Total** | **45** | **25 schema fields** | **564** | **30 / 45 (66.7%)** |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

@@ -6,7 +6,7 @@ colorTo: green
 sdk: static
 pinned: false
 license: cc-by-4.0
-short_description: Explore 20 published marketing benchmarks & 24 Healthcare, Housing, Influencer & Privacy ad rules
+short_description: Explore 21 published marketing benchmarks & 24 Healthcare, Housing, Influencer & Privacy ad rules
 datasets:
   - EON8-Data/digital-marketing-benchmarks-compliance-database
 tags:
